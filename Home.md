@@ -16,6 +16,6 @@
 
 * **[como trabajar con distintos branches](https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches)**
 
-[Link-name2](#Header2)
+* **[Como arreglar .project](https://github.com/matiaslp/tp-anual-grupo1-frontend/wiki/Como-arreglar-.project)**
 
 * **[Hibernate Documentation](http://hibernate.org/orm/documentation/5.2/)**
