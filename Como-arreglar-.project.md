@@ -1,3 +1,5 @@
+### Como arreglar .project
+
 Si se te rompe el proyecto porque te falta .project .classpath o .settings/.
 
 1) Borra el projecto
