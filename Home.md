@@ -1,20 +1,19 @@
-Si se te rompe el proyecto porque te falta .project .classpath o .settings/ ejecuta las siguinetes lineas:
+### Welcome to the tp-anual-grupo1 wiki!
 
-git checkout 2e169748b1c03a53eff809025eb4b3278199821e .settings/*
+## Links útiles
 
+* **[Trello](https://trello.com/dds47)**
 
-git checkout 2e169748b1c03a53eff809025eb4b3278199821e .classpath
+* **[Para visualizar el diagrama de Clases](http://www.objectaid.net/update)**
 
+* **[Apuntes de otra cursada de DDS](http://ddsutn.com.ar/cursos/miercoles-noche-2016/seguimiento-clases-mircoles-a-la-noche-2016)** - Incluye varios apuntes sobre REST, Aplicaciones Web, AngularJS y demas
 
-git checkout 2e169748b1c03a53eff809025eb4b3278199821e .project
+* **[Video de AngularJS](https://www.codeschool.com/courses/shaping-up-with-angular-js)**
 
+* **[Canal de YouTube de AngularJS](https://www.youtube.com/user/angularjs/videos)**
 
-git rm -r --cached .classpath
+* **[Como Instalar MySQL](http://dev.mysql.com/doc/refman/5.7/en/installing.html)**
 
+* **[como trabajar con distintos branches](https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches)**
 
-git rm -r --cached .settings
-
-
-git rm -r --cached .project
-
-
+* **[Hibernate Documentation](http://hibernate.org/orm/documentation/5.2/)**
